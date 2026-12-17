@@ -1,4 +1,4 @@
-// Copyright (c) 2026 B0h0mieBG. All right reserved.
+// Copyright (c) 2026 B0h0mieBG. All rights reserved.
 
 // This repo is published for viewing and educational reference only. No software is provided along with this source code.
 
@@ -14,13 +14,15 @@
 // - Copy, modify, merge or create derivative works with this source code.
 // - Distribute, sublicense, or sell the copies of this code.
 
-// THE SOURCE CODE PROVIDED "AS IS", WITHOUT WARRENTY OF ANY KIND.
+// THE SOURCE CODE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 
 #ifndef SUBMITRESULT_H
 #define SUBMITRESULT_H
 
 #include "tools/Clock.h"
 #include "algorithm/Algorithm.h"
+#include <string>
+#include <cstdint>
 
 struct SubmitResult{
     SubmitResult() = delete;
