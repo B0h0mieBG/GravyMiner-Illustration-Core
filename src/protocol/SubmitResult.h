@@ -23,7 +23,7 @@
 #include "algorithm/Algorithm.h"
 
 struct SubmitResult{
-    SubmitResult() = default;
+    SubmitResult() = delete;
 
     SubmitResult(int64_t sequent, const std::string& jobid, uint64_t difficulty, uint64_t actual_difficulty, int64_t id, uint32_t deviceindex, Algorithm::Id algorithm = Algorithm::invalid):
         seq(sequent),
